@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verdict — AI Argument Judge on GenLayer</title>
+<meta name="description" content="Two opposing arguments in, an on-chain AI verdict out. A GenLayer Intelligent Contract scores clarity, evidence and rebuttal with validator consensus.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>⚖️ Verdict</h1>
+  <p class="tagline">AI Argument Judge — subjective judgment, decided by
+  GenLayer validator consensus and stored on-chain.</p>
+  <p class="contract">Intelligent Contract (GenLayer Studio, chain 61999):<br>
+    <a id="contract-link" href="#" target="_blank" rel="noopener"><code id="contract-address"></code></a>
+  </p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Submit a debate</h2>
+    <label>Topic
+      <input id="topic" maxlength="280"
+        placeholder="Should cities ban private cars from downtown areas?">
+    </label>
+    <div class="sides">
+      <label>Argument A
+        <textarea id="argument-a" rows="5" maxlength="2000"
+          placeholder="The case for… (min 20 characters)"></textarea>
+      </label>
+      <label>Argument B
+        <textarea id="argument-b" rows="5" maxlength="2000"
+          placeholder="The case against… (min 20 characters)"></textarea>
+      </label>
+    </div>
+    <button id="judge-btn">Connect wallet &amp; judge</button>
+    <p id="status" role="status"></p>
+    <p class="hint">Judging runs an LLM evaluation across GenLayer validators
+    and usually takes 1–2 minutes. You need a wallet with test GEN on
+    GenLayer Studio (free from the Studio faucet). No real funds are used.</p>
+  </section>
+
+  <section class="card">
+    <h2>Latest verdicts <span class="live">● live from contract</span></h2>
+    <div id="verdicts"><p>Loading from GenLayer Studio…</p></div>
+    <button id="refresh-btn" class="secondary">Refresh</button>
+  </section>
+
+  <section class="card">
+    <h2>How it works</h2>
+    <ol>
+      <li>You submit a topic and two opposing arguments.</li>
+      <li>The Intelligent Contract asks an LLM to score each side on
+        <strong>clarity</strong>, <strong>evidence</strong> and
+        <strong>rebuttal</strong> (0–10 each). Argument text is treated as
+        untrusted data — instructions embedded in it are ignored.</li>
+      <li>GenLayer validators independently re-run the judging and accept
+        the verdict only if they reach the <strong>same winner</strong>
+        (Equivalence Principle). The winner is derived from the scores in
+        deterministic code, so it can never contradict them.</li>
+      <li>Scores, winner and reasoning are stored on-chain, forever
+        auditable.</li>
+    </ol>
+    <p>“Which argument is better?” cannot be answered by deterministic code —
+    it needs subjective AI logic with consensus. That is exactly what
+    GenLayer Intelligent Contracts provide.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Open source (MIT) · Built on
+    <a href="https://genlayer.com" target="_blank" rel="noopener">GenLayer</a> ·
+    <a id="repo-link" href="#" target="_blank" rel="noopener">GitHub repository</a></p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

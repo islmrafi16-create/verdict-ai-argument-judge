@@ -1,0 +1,28 @@
+{
+  "network": "GenLayer Studio (studionet)",
+  "chain_id": 61999,
+  "rpc_url": "https://studio.genlayer.com/api",
+  "contract_address": "0x62e7d5CAc5600818811fd9378484428939FD9602",
+  "deploy_tx": "0xa7384341fcb80c58c7f286bdab360719754578d0eccabcb67c08340e8293a34e",
+  "demo_judge_tx": "0x0a210b62691cc82014fb96ac8fdb04e1d095120ad78acb293d6a130f6123a7cc",
+  "demo_verdict": {
+    "id": 1,
+    "topic": "Should cities ban private cars from downtown areas?",
+    "winner": "draw",
+    "scores": {
+      "a": {
+        "clarity": 9,
+        "evidence": 8,
+        "rebuttal": 7,
+        "total": 24
+      },
+      "b": {
+        "clarity": 9,
+        "evidence": 7,
+        "rebuttal": 8,
+        "total": 24
+      }
+    },
+    "reasoning": "Both arguments are concise, clear, and well-structured, scoring highly on clarity. Argument A provides strong positive outcomes and references empirical studies on retail impact, while implicitly touching on safety and health. Argument B effectively highlights equity concerns for specific demographics and raises a valid geographic displacement critique that serves as a strong rebuttal to the core policy."
+  }
+}
